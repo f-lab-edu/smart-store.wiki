@@ -7,7 +7,5 @@
 기존의 스마트스토어 서비스를 참고하여 만든 API서버 프로젝트입니다.
 </p>
 
-# 사용기술 및 개발환경
-SpringBoot, Maven, MyBatis, Java, MySQL
 
 
