@@ -2,7 +2,7 @@
 ### [https://isaac1102.github.io](https://isaac1102.github.io)      
    
 ## ✅서버확장
-###  1. 서비스 이용자 수가 감당이 안될 때 서버를 어떻게 확장해야 할까](https://isaac1102.github.io/2001/04/15/server-scaling)
+###  1. [서비스 이용자 수가 감당이 안될 때 서버를 어떻게 확장해야 할까](https://isaac1102.github.io/2001/04/15/server-scaling)
 ###  2. [로드 밸런싱을 사용하여 사용자 요청 분산하기](#)
 ###  3. [여러 대의 서버들은 어떻게 세션 정보를 공유할까](#)
 
