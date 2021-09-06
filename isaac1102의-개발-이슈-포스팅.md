@@ -13,4 +13,4 @@
 ###  5. [캐싱 적용으로 서버의 부하를 줄이기](#)
 
 ## ✅CI/CD
-###  6. [개발에만 집중할 수 있도록 CI/CD 서버구축하기](https://isaac1102.github.io/2021/07/01/jenkins) 
+###  6. [배포자동화 적용 - CI/CD 서버구축하기](https://isaac1102.github.io/2021/07/01/jenkins) 
