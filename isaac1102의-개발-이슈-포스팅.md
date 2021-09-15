@@ -2,15 +2,10 @@
 ### [https://isaac1102.github.io](https://isaac1102.github.io)      
    
 ## ✅서버확장
-###  1. [서비스 이용자 수가 감당이 안될 때 서버를 어떻게 확장해야 할까](https://isaac1102.github.io/2021/03/20/server-scaling)
-###  2. [로드 밸런싱으로 사용자 요청 분산하기](#)
-###  3. [여러 대의 서버들은 어떻게 세션 정보를 공유할까](#)
+### [서비스 이용자 수가 감당이 안될 때 서버를 어떻게 확장해야 할까](https://isaac1102.github.io/2021/03/20/server-scaling) 
 
 ## ✅데이터베이스 
-### 4. [MySQL Replication으로 부하 분산하기](https://isaac1102.github.io/2021/06/08/replication)
-
-## ✅성능개선
-###  5. [캐싱 적용으로 서버의 부하를 줄이기](#)
-
+### [MySQL Replication으로 부하 분산하기](https://isaac1102.github.io/2021/06/08/replication)
+ 
 ## ✅CI/CD
-###  6. [배포자동화 적용 - CI/CD 서버구축하기](https://isaac1102.github.io/2021/07/01/jenkins) 
+### [배포자동화 적용 - CI/CD 서버구축하기](https://isaac1102.github.io/2021/07/01/jenkins) 
